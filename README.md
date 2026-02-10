@@ -1,83 +1,69 @@
-Objective
+# Objective
 
 This project analyzes how Bitcoin market sentiment (Fear and Greed Index) affects trader behavior and performance on Hyperliquid. The goal is to identify patterns that can inform smarter trading strategies.
 
-Datasets Used
+# Datasets Used
 
-Fear Greed sentiment dataset containing daily market classification
+  1.Fear Greed sentiment dataset containing daily market classification
 
-Historical Hyperliquid trader data containing trade level information such as PnL, size, timestamp, and account
+  2.Historical Hyperliquid trader data containing trade level information such as PnL, size, timestamp, and account
 
-Methodology
+# Methodology
 
-Cleaned both datasets and checked for missing values and duplicates
+  1.Cleaned both datasets and checked for missing values and duplicates
 
-Converted timestamps to a common Date format for alignment
+  2.Converted timestamps to a common Date format for alignment
 
-Merged trade data with daily sentiment classification
+  3.Merged trade data with daily sentiment classification
 
-Created key daily metrics per trader:
+  4.Created key daily metrics per trader
 
-Daily PnL
+  5.Compared these metrics across different sentiment states
 
-Number of trades
+  6.Visualized patterns using bar charts to derive insights
 
-Average trade size as leverage proxy
+# Key Insights
 
-Win rate
+  Traders generate higher profits during Fear and Extreme Fear compared to Greed periods
 
-Compared these metrics across different sentiment states
+  Win rate is higher during Greed but overall PnL is lower, indicating small wins and large losses
 
-Segmented traders into:
+  Traders execute more trades during Fear periods
 
-High size vs Low size traders
+  Average trade size is highest during Fear, indicating larger position taking
 
-Frequent vs Infrequent traders
+  High size traders perform very well in Fear but poorly in Greed
 
-Visualized patterns using bar charts to derive insights
+  Frequent traders overtrade during Greed and reduce profitability
 
-Key Insights
+# Strategy Recommendations
 
-Traders generate higher profits during Fear and Extreme Fear compared to Greed periods
+  Reduce position size and avoid overtrading during Greed periods
 
-Win rate is higher during Greed but overall PnL is lower, indicating small wins and large losses
+  Use larger position sizes during Fear periods where volatility creates opportunity
 
-Traders execute more trades during Fear periods
+  Frequent traders should limit trade count during Greed days
 
-Average trade size is highest during Fear, indicating larger position taking
+  Risk management rules should adapt dynamically to market sentiment
 
-High size traders perform very well in Fear but poorly in Greed
+# How to Run
 
-Frequent traders overtrade during Greed and reduce profitability
+  Place datasets inside folders:
 
-Strategy Recommendations
+    fg/ for fear greed CSV
 
-Reduce position size and avoid overtrading during Greed periods
+    hd/ for historical trades CSV
 
-Use larger position sizes during Fear periods where volatility creates opportunity
+  Open the notebook and run cells sequentially
 
-Frequent traders should limit trade count during Greed days
+  Charts and insights will be generated automatically
 
-Risk management rules should adapt dynamically to market sentiment
+# Outputs
 
-How to Run
+  Clean merged dataset with daily trader metrics
 
-Place datasets inside folders:
+  Charts comparing behavior across sentiments
 
-fg/ for fear greed CSV
+  Trader segmentation analysis
 
-hd/ for historical trades CSV
-
-Open the notebook and run cells sequentially
-
-Charts and insights will be generated automatically
-
-Outputs
-
-Clean merged dataset with daily trader metrics
-
-Charts comparing behavior across sentiments
-
-Trader segmentation analysis
-
-Actionable strategy insights
+  Actionable strategy insights
